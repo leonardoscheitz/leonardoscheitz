@@ -45,6 +45,8 @@ My day-to-day experience combines **automation, data workflows and operational s
 
 I’m particularly interested in **back-end development, application architecture, integrations and digital products**. I value clarity, ownership and consistent execution.
 
+**CSV cleanup service:** consolidate exports, remove duplicates and review the processing rules. [See the scope and request a quote](https://morven-systems.leonardo-scheitz.chatgpt.site/csv).
+
 > **Less noise. More building.**
 
 <br />
